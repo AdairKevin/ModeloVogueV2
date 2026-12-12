@@ -353,6 +353,7 @@ var Reveal = (function () {
     [".dresscode-card", "zoom", 0],
     [".gifts-heading > *", "up", 0.12],
     [".gifts-card", "zoom", 0],
+    [".pase-gafete", "up", 0],
     [".rsvp-card", "zoom", 0],
     [".social-section > *", "up", 0.12],
     [".mirai-footer > *", "up", 0.1],

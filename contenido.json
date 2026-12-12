@@ -181,6 +181,11 @@
     "link": "#",
     "boton": "VER MESA DE REGALOS <span aria-hidden=\"true\">→</span>"
   },
+  "boletos": {
+    "evento": "DEMO",
+    "titulo": "Front Row",
+    "reservado": "Reservado para"
+  },
   "confirmacion": {
     "etiqueta": "RSVP",
     "titulo": "¿Nos acompañas?",

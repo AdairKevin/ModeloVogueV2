@@ -1108,6 +1108,80 @@ UBICACIONES
   }
 }
 
+/* PASE (boletos digitales): gafete de primera fila colgado de su listón */
+.pase-section {
+  position: relative;
+  margin-top: -5rem; /* sube hasta la tarjeta de regalos: de ahí cuelga el listón */
+  padding: 0 1.5rem 4rem;
+  overflow: hidden;
+  text-align: center;
+}
+.pase-section[hidden],
+.pase-section:not([data-estado="listo"]) .pase-reservado {
+  display: none;
+}
+.pase-gafete {
+  position: relative;
+  width: min(100%, 310px);
+  margin: 150px auto 0;
+  padding-top: 62px;
+  background: var(--color-white);
+  box-shadow: 0 25px 50px rgba(120, 60, 80, 0.22);
+}
+/* Listón */
+.pase-gafete::before {
+  content: "";
+  position: absolute;
+  bottom: calc(100% - 30px);
+  left: 50%;
+  width: 34px;
+  height: 190px;
+  translate: -50% 0;
+  background: linear-gradient(90deg, #d91a5c, var(--color-accent) 30% 70%, #d91a5c);
+}
+/* Broche de oro rosado */
+.pase-gafete::after {
+  content: "";
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  width: 58px;
+  height: 20px;
+  translate: -50% 0;
+  border-radius: var(--radius-full);
+  background: var(--gradient-rose-gold);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+.pase-titulo {
+  padding: 0 1rem;
+  font-family: var(--font-subtitle);
+  font-size: 2.9rem;
+  line-height: 1;
+  color: var(--color-black);
+}
+.pase-reservado {
+  margin-top: 1.6rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-title);
+}
+.pase-nombre {
+  padding: 0.2rem 1.25rem 1.6rem;
+  font-family: var(--font-title);
+  font-size: 2.35rem;
+  line-height: 1.15;
+  color: var(--color-accent);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.pase-lugares {
+  padding: 1rem;
+  background: var(--color-black);
+  font-family: var(--font-body);
+  font-size: 1.2rem;
+  color: var(--color-white);
+}
+
 /* RSVP, SOCIAL Y FOOTER */
 .dresscode-section,
 .gifts-section,
