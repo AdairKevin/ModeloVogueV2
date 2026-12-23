@@ -1252,26 +1252,10 @@ UBICACIONES
 .social-note {
   margin-top: 1rem;
 }
-.mirai-footer {
-  padding: 4rem 1.5rem;
-  text-align: center;
+footer {
   background: var(--color-title);
   color: var(--color-white);
-}
-.mirai-footer span,
-.mirai-footer small {
-  display: block;
-  font-family: var(--font-subtitle);
-  font-size: 0.65rem;
-  letter-spacing: 4px;
-}
-.mirai-footer p {
-  margin: 1rem 0 0.4rem;
   font-family: var(--font-body);
-}
-.mirai-footer a {
-  font-family: var(--font-title);
-  font-size: 3.5rem;
-  line-height: 1;
-  color: var(--color-primary);
+  --pie-titulo: var(--font-title);
+  --pie-acento: var(--color-primary);
 }

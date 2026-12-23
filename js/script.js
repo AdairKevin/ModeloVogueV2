@@ -356,7 +356,7 @@ var Reveal = (function () {
     [".pase-gafete", "up", 0],
     [".rsvp-card", "zoom", 0],
     [".social-section > *", "up", 0.12],
-    [".mirai-footer > *", "up", 0.1],
+    [".pie-mirai > *", "up", 0.1],
   ];
 
   function preparar() {

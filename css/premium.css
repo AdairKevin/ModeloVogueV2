@@ -432,18 +432,6 @@
   background-color: transparent;
 }
 
-.mirai-footer a {
-  display: inline-block;
-  transition:
-    scale 0.5s var(--ease-premium),
-    color 0.4s ease;
-}
-
-.mirai-footer a:hover {
-  scale: 1.06;
-  color: var(--color-white);
-}
-
 /* =====================================================
    BOTÓN DE MÚSICA
 ===================================================== */

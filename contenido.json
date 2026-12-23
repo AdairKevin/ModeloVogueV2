@@ -60,7 +60,7 @@
   "historia": {
     "categoria": "ARTÍCULO PRINCIPAL",
     "titulo": "Un nuevo capítulo comienza",
-    "subtitulo": "Edición Especial · Junio 2027",
+    "subtitulo": "Edición Especial · Marzo 2027",
     "foto": "assets/img/fotos/foto2.jpg",
     "fotoAlt": "Sesión editorial de NYAH",
     "pieDeFoto": "NYAH · Fotografía oficial para la Edición XV · Primavera 2027",
@@ -204,12 +204,15 @@
     "nota": "y forma parte de nuestra edición especial."
   },
   "footer": {
-    "etiqueta": "INVITACIÓN DIGITAL",
-    "texto": "Diseñada con intención por",
-    "link": "#",
-    "marcaAria": "Mirai",
-    "marca": "MIRAI",
-    "subtitulo": "CREATIVE STUDIO"
+    "texto": "Invitación diseñada por",
+    "marca": "Mirai Contenido Digital",
+    "frase": "El futuro conecta.",
+    "whatsapp": "https://wa.me/525582932796?text=%C2%A1Hola%2C%20Mirai!%20Vi%20una%20invitaci%C3%B3n%20del%20modelo%20Vogue%2015%20Edit%20y%20me%20gustar%C3%ADa%20una%20as%C3%AD.",
+    "whatsappTexto": "Quiero una invitación así",
+    "instagram": "https://www.instagram.com/mirai.cdigital/",
+    "facebook": "https://www.facebook.com/profile.php?id=61568997140138",
+    "tiktok": "https://www.tiktok.com/@mirai_contenidodigital",
+    "anio": "© 2026"
   },
   "textosFecha": {
     "meses": [
