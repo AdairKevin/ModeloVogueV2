@@ -1,0 +1,68 @@
+/* MEJORAS: se carga al final y solo afina el diseño (lectura, toque y movimiento). */
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+button:active,
+.boarding-pass a:active {
+  scale: 0.97;
+}
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+/* Las letras de fondo siguen ahí, más tenues para no pelear con los títulos */
+#name::before, #countdown::before {
+  opacity: 0.5;
+}
+.schedule::before {
+  opacity: 0.6;
+}
+.editorial-category, .schedule-tag, .editorial-tag, .editorial-label, .edition-xv, .dresscode-label, .gifts-edition, .minutes {
+  color: #b0305f;
+}
+.day-name {
+  color: #b0305f !important;
+}
+.boarding-pass span {
+  color: #8d2a50;
+}
+.schedule-description {
+  color: #6d5a63;
+}
+.editorial-subtitle, .edition-year, .invitation-content figcaption.reveal {
+  color: #6d5a63;
+}
+section .section-title > span.reveal {
+  color: #b0305f;
+}
+.hero-scroll, .time_txt {
+  font-size: 0.72rem;
+  letter-spacing: 3px;
+  text-indent: 3px;
+}
+.day-name {
+  font-size: 0.75rem;
+}
+.boarding-pass h4 {
+  font-family: "Bodoni Moda", "Playfair Display", serif;
+  text-transform: uppercase;
+}
+.boarding-pass a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  box-sizing: border-box;
+}
+.time_txt, .day-name {
+  line-height: 1.5;
+}

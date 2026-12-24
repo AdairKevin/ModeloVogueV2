@@ -22,7 +22,7 @@
     "botonAria": "Activar o pausar música"
   },
   "portada": {
-    "titulo": "<span class=\"hero-line\" style=\"--i: 0\">Its</span> <span class=\"hero-line\" style=\"--i: 1\">Party</span> <span class=\"hero-line\" style=\"--i: 2\">Time!</span>",
+    "titulo": "<span class=\"hero-line\" style=\"--i: 0\">It’s</span> <span class=\"hero-line\" style=\"--i: 1\">Party</span> <span class=\"hero-line\" style=\"--i: 2\">Time!</span>",
     "desliza": "Desliza"
   },
   "nombre": {
@@ -48,7 +48,7 @@
   },
   "cuentaRegresiva": {
     "titulo": "Solo faltan:",
-    "dias": "Dias",
+    "dias": "Días",
     "horas": "Hrs",
     "minutos": "Min",
     "segundos": "Seg"
@@ -71,22 +71,22 @@
   "collage": {
     "fotos": [
       {
-        "foto": "./assets/img/fotos/foto1.jpg"
+        "foto": "./assets/img/fotos/foto1.jpg", "alt": "NYAH con corona y lentes oscuros"
       },
       {
-        "foto": "./assets/img/fotos/foto2.jpg"
+        "foto": "./assets/img/fotos/foto2.jpg", "alt": "NYAH recostada entre globos"
       },
       {
-        "foto": "./assets/img/fotos/foto2.jpg"
+        "foto": "./assets/img/fotos/foto2.jpg", "alt": "NYAH recostada entre globos"
       },
       {
-        "foto": "./assets/img/fotos/foto1.jpg"
+        "foto": "./assets/img/fotos/foto1.jpg", "alt": "NYAH con corona y lentes oscuros"
       }
     ]
   },
   "familia": {
     "subtitulo": "CON GRATITUD",
-    "titulo": "EN ESTE IMPORTANTE DIA",
+    "titulo": "EN ESTE IMPORTANTE DÍA",
     "texto": "Este momento no sería el mismo sin el amor, la guía y el apoyo de quienes han caminado a nuestro lado. Gracias a nuestros padres y padrinos por acompañarnos y ser parte de esta historia.",
     "grupos": [
       {
@@ -116,7 +116,7 @@
         "hora": "<span class=\"hour\">07</span> <span class=\"minutes\">00 PM</span>",
         "numero": "02",
         "actividad": "Recepción",
-        "lugar": "Jardín Las Palmas"
+        "lugar": "Jardín Magnolia"
       },
       {
         "hora": "<span class=\"hour\">08</span> <span class=\"minutes\">00 PM</span>",
@@ -136,7 +136,7 @@
     ]
   },
   "ubicaciones": {
-    "imagen": "./assets/icons/copas.png",
+    "imagen": "./assets/icons/copas.webp",
     "etiqueta": "DESTINOS",
     "titulo": "Tu Pase de Acceso",
     "pases": [
@@ -147,7 +147,7 @@
         "dato1": "<span>BOARDING</span> <strong>05:00 PM</strong>",
         "dato2": "<span>DATE</span> <strong data-fecha-corta=\"\">(se llena sola)</strong>",
         "dato3": "<span>DRESS CODE</span> <strong>FORMAL</strong>",
-        "mapa": "#",
+        "mapa": "https://www.google.com/maps/search/?api=1&query=Parroquia%20San%20Jos%C3%A9",
         "boton": "VER UBICACIÓN →"
       },
       {
@@ -157,7 +157,7 @@
         "dato1": "<span>BOARDING</span> <strong>07:00 PM</strong>",
         "dato2": "<span>DATE</span> <strong data-fecha-corta=\"\">(se llena sola)</strong>",
         "dato3": "<span>DRESS CODE</span> <strong>FORMAL</strong>",
-        "mapa": "#",
+        "mapa": "https://www.google.com/maps/search/?api=1&query=Jard%C3%ADn%20Magnolia",
         "boton": "VER UBICACIÓN →"
       }
     ]
@@ -178,7 +178,7 @@
     "edicion": "XV EDITION",
     "tituloTarjeta": "Un detalle para recordar",
     "texto": "Si deseas obsequiarme algo, encontrarás una opción pensada con mucho cariño.",
-    "link": "#",
+    "link": "https://mesaderegalos.liverpool.com.mx/",
     "boton": "VER MESA DE REGALOS <span aria-hidden=\"true\">→</span>"
   },
   "boletos": {
@@ -190,7 +190,7 @@
     "etiqueta": "RSVP",
     "titulo": "¿Nos acompañas?",
     "texto": "Confirma tu asistencia para reservar tu lugar en esta edición especial.",
-    "link": "https://wa.me/",
+    "link": "https://wa.me/?text=%C2%A1Hola%21%20Confirmo%20mi%20asistencia%20a%20los%20XV%20a%C3%B1os%20de%20Nyah.",
     "boton": "CONFIRMAR ASISTENCIA <span aria-hidden=\"true\">→</span>",
     "whatsapp": "",
     "mensajeWhatsapp": "Hola, confirmo mi asistencia a los XV de NYAH. Soy "
@@ -247,18 +247,18 @@
       "DOMINGO",
       "LUNES",
       "MARTES",
-      "MIERCOLES",
+      "MIÉRCOLES",
       "JUEVES",
       "VIERNES",
-      "SABADO"
+      "SÁBADO"
     ],
     "diasCalendario": [
       "LUN",
       "MAR",
-      "MIE",
+      "MIÉ",
       "JUE",
       "VIE",
-      "SAB",
+      "SÁB",
       "DOM"
     ],
     "hoy": "¡Hoy es el gran día!"

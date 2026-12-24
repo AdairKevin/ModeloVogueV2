@@ -275,7 +275,7 @@
   border-radius: 50%;
 
   background-color: #ffe1e1;
-  background-image: url("../assets/img/envelope/selloV.png");
+  background-image: url("../assets/img/envelope/selloV.webp");
   background-position: center;
   background-size: 100%;
   background-repeat: no-repeat;
@@ -294,8 +294,10 @@
   -webkit-tap-highlight-color: transparent;
 }
 
+@media (hover: hover) {
 .wax-seal:hover {
   transform: translate(-50%, -50%) scale(1.08);
+}
 }
 
 .wax-seal:focus-visible {

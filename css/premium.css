@@ -160,8 +160,10 @@
   box-shadow: 0 30px 60px -25px rgba(120, 60, 80, 0.45);
 }
 
+@media (hover: hover) {
 .container-fotos img:hover {
   box-shadow: 0 16px 34px rgba(0, 0, 0, 0.35);
+}
 }
 
 /* =====================================================
@@ -278,10 +280,12 @@
   pointer-events: none;
 }
 
+@media (hover: hover) {
 .btn-calendar:hover::after,
 .gifts-link:hover::after,
 .rsvp-link:hover::after {
   translate: 120% 0;
+}
 }
 
 .btn-calendar:active,
@@ -324,9 +328,11 @@
     translate 0.6s var(--ease-premium);
 }
 
+@media (hover: hover) {
 .card:hover {
   translate: 0 -6px;
   box-shadow: 0 24px 44px rgba(120, 60, 80, 0.22);
+}
 }
 
 /* =====================================================
@@ -341,8 +347,10 @@
   transition: scale 0.5s var(--ease-premium);
 }
 
+@media (hover: hover) {
 .schedule-item:hover .schedule-content::before {
   scale: 1.5;
+}
 }
 
 .schedule-content p {
@@ -367,9 +375,11 @@
   );
 }
 
+@media (hover: hover) {
 .boarding-pass:hover {
   translate: 0 -8px;
   box-shadow: 0 34px 60px rgba(120, 60, 80, 0.2);
+}
 }
 
 .boarding-pass a {
@@ -380,8 +390,10 @@
   transition: letter-spacing 0.5s var(--ease-premium);
 }
 
+@media (hover: hover) {
 .boarding-pass a:hover {
   letter-spacing: 6px;
+}
 }
 
 /* =====================================================
@@ -395,11 +407,13 @@
     translate 0.6s var(--ease-premium);
 }
 
+@media (hover: hover) {
 .dresscode-card:hover,
 .gifts-card:hover,
 .rsvp-card:hover {
   translate: 0 -6px;
   box-shadow: 0 28px 50px rgba(120, 60, 80, 0.2);
+}
 }
 
 .dresscode-number {
@@ -428,8 +442,10 @@
   padding-bottom: 0.1em;
 }
 
+@media (hover: hover) {
 .social-hashtag:hover {
   background-color: transparent;
+}
 }
 
 /* =====================================================
@@ -456,8 +472,10 @@
   -webkit-tap-highlight-color: transparent;
 }
 
+@media (hover: hover) {
 .music-btn:hover {
   scale: 1.08;
+}
 }
 
 .music-btn:focus-visible {

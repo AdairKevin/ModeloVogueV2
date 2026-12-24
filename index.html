@@ -32,7 +32,8 @@
     <link rel="stylesheet" href="css/premium.css">
     <link rel="stylesheet" href="css/responsive.css">
     <link rel="stylesheet" href="css/pie-mirai.css">
-  </head>
+  <link rel="stylesheet" href="css/mejoras.css">
+</head>
   <body class="">
     <!-- Todos los textos, fotos y links se editan en contenido.json; aquí solo van variables -->
     <template id="plantilla">
@@ -242,7 +243,7 @@
         <section class="collage">
           {{#collage.fotos}}
           <div class="card card{{@indice}}">
-            <img src="{{foto}}">
+            <img src="{{foto}}" alt="{{alt}}">
           </div>
           {{/collage.fotos}}
 

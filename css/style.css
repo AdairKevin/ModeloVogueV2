@@ -25,7 +25,7 @@
   width: 80%;
   height: 80%;
 
-  background-image: url("../assets/icons/champ.png");
+  background-image: url("../assets/icons/champ.webp");
   background-size: contain;
   background-position: bottom right;
   background-repeat: no-repeat;
@@ -388,9 +388,11 @@ BOTÓN
   transition: 0.35s;
 }
 
+@media (hover: hover) {
 .btn-calendar:hover {
   background: var(--color-secondary);
   color: var(--color-white);
+}
 }
 
 /*=========================================
@@ -1096,9 +1098,11 @@ UBICACIONES
   transition: var(--transition);
 }
 
+@media (hover: hover) {
 .gifts-link:hover {
   background: var(--color-secondary);
   color: var(--color-white);
+}
 }
 
 @media screen and (min-width: 768px) {
@@ -1238,10 +1242,12 @@ UBICACIONES
   color: var(--color-title);
   transition: var(--transition);
 }
+@media (hover: hover) {
 .rsvp-link:hover,
 .social-hashtag:hover {
   background: var(--color-secondary);
   color: var(--color-white);
+}
 }
 .social-hashtag {
   border: 0;
